@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img">
+<circle cx="100" cy="100" r="95" fill="#26383e" stroke="#d6a45b" stroke-width="6"/><circle cx="100" cy="100" r="84" fill="none" stroke="#fff" stroke-width="4"/><g stroke="#d6a45b" stroke-width="4" stroke-linecap="round"><path d="M100 26v14M100 160v14M26 100h14M160 100h14M63 36l7 12M137 164l-7-12M36 63l12 7M164 137l-12-7M137 36l-7 12M63 164l7-12M36 137l12-7M164 63l-12 7"/></g><path d="M100 100l20-46M100 100l48 22" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="100" cy="100" r="6" fill="#d6a45b"/>
+</svg>
